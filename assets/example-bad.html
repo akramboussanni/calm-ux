@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Example: the long page</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:13px/1.4 Arial,sans-serif;background:#0b0b0d;color:#e8e8ea;display:flex}
+aside{width:190px;border-right:1px solid #2c2c33;padding:14px;height:100vh;position:sticky;top:0}aside div{padding:8px;border:1px solid transparent;margin:3px 0}aside .on{border-color:#4b4bd6;background:#1b1b3a}
+main{flex:1;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid #2c2c33}
+.crumb,.cap{font:10px monospace;letter-spacing:.08em;text-transform:uppercase;color:#8c8c96}h1{font-size:20px;margin:2px 0}
+button,select,input{font:12px Arial;background:#0b0b0d;color:#e8e8ea;border:1px solid #55555f;padding:7px 10px}
+.strip{white-space:nowrap;overflow-x:scroll;border-bottom:1px solid #2c2c33;padding:8px 18px}.strip span{font:10px monospace;margin-right:22px}.strip i{color:#e0a020;font-style:normal}
+.card{margin:14px 18px;border:1px solid #2c2c33;padding:14px;background:#131316}.row{display:flex;gap:8px;align-items:center;margin:9px 0;flex-wrap:wrap}
+.tabs b{border:1px solid #55555f;padding:5px 8px;font-weight:400}.send{background:#1c1cb8;border-color:#1c1cb8}
+.tag{font:10px monospace;text-transform:uppercase;border:1px solid #55555f;padding:3px 6px}.urgent{color:#ff5a5a;border-color:#ff5a5a}
+.item{border:1px solid #2c2c33;margin-top:12px}.item>div{padding:12px;border-bottom:1px solid #2c2c33}
+</style>
+<aside><b>◧ Returns</b><div>▢ Dashboard</div><div>▢ Live queue</div><div class="on">▢ Batch replies</div><div>▢ Knowledge</div><div>▢ Automation</div></aside>
+<main><div class="top"><div><div class="crumb">Workspace / Returns / Batch</div><h1>Batch replies</h1></div><div><span class="cap">Updated just now</span> <button>Sync inbox</button> <button>Draft pending now</button></div></div>
+<div class="strip"><span><i>●</i> INBOX <b>NOT CONNECTED</b></span><span><i>●</i> CARRIER API NOT CONNECTED</span><span><i>●</i> WAREHOUSE NOT CONNECTED</span><span><i>●</i> PAYMENTS NOT CONNECTED</span><span><i>●</i> KNOWLEDGE NOT CONNECTED</span><span><i>●</i> CHAT NOT CONNECTED</span><span><i>●</i> ANALYTICS NOT CONNECTED</span><span><i>●</i> BILLING NOT CONNECTED</span><span><i>●</i> SEARCH INDEX NOT CONNECTED</span></div>
+<div class="card"><b style="font-size:15px">Batch reply desk</b>
+<div class="row tabs"><b>All 6</b><b>Needs first response 0</b><b>Needs next response 0</b></div>
+<div class="row"><b>Label</b><select><option>All labels</select><b>Tier</b><select><option>All tiers</select><b>Customer type</b><select><option>All customers</select><b>Sort by date</b><select><option>Created, newest first</select></div>
+<div class="row"><input placeholder="Search answers" style="width:38%"><select><option>All categories</select><select><option>All groups</select><select><option>All priorities</select><select><option>All agents</select></div>
+<div class="row">▸ More filters</div><div class="row">Group by <span class="tabs"><b>Category</b><b>Issue</b><b>Tag</b></span></div><div class="cap">6 shown · 6 needing a response · 0 hidden this session</div></div>
+<div class="card"><div class="row" style="justify-content:space-between"><b style="font-size:16px">Other · 6</b><span><button>Draft pending in group</button> <button class="send">Send 0 ready replies</button></span></div>
+<div class="item"><div class="row" style="justify-content:space-between;margin:0"><span><b>Refund not received after return was delivered</b><br><span class="cap">just now · Maple &amp; Co · unassigned</span><br><button>Claim</button></span><span><span class="tag">Metadata not synced</span> <span class="tag urgent">Urgent</span> <span class="tag">Other</span> <button>×</button></span></div>
+<div><div class="cap">Customer query</div><p>Hi, the tracking page says my return was delivered to your warehouse nine days ago but I still have not been refunded. Order 48213. Can you tell me what is going on?</p><button>Open context</button></div>
+<div><div class="cap">Suggested response</div><p>Hello, thanks for getting in touch. I can see the parcel was scanned in on the 3rd…</p></div></div></div></main>

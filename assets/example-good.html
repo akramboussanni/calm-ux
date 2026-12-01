@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>Example: the queue</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,sans-serif;background:#141416;color:#ececee;height:100vh;display:grid;grid-template-rows:52px 28px 1fr 36px;overflow:hidden}
+.q{color:#9a9aa4}.head{display:flex;align-items:center;gap:16px;padding:0 20px;border-bottom:1px solid #26262b}.prog{width:200px;height:3px;background:#2c2c33;border-radius:2px}.prog i{display:block;width:13%;height:100%;background:#8a8af5;border-radius:2px}
+.seg{background:#1e1e22;border-radius:8px;padding:3px;display:flex;gap:2px;font-size:13px}.seg b{padding:4px 10px;border-radius:6px;font-weight:500}.seg .on{background:#2e2e35}
+.bar{display:flex;align-items:center;justify-content:center;font-size:12px;color:#9a9aa4}
+.work{display:grid;grid-template-columns:minmax(300px,1fr) minmax(360px,1.3fr) 280px 48px;min-height:0}.work>*{padding:22px 24px;min-height:0;overflow-y:auto}.work>*+*{border-left:1px solid #26262b}
+h1{font-size:19px;font-weight:600;margin:0 0 6px}.meta{font-size:12px;color:#9a9aa4;display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.wait{color:#e0a43a}
+.msg{background:#1e1e22;border-radius:12px;padding:12px 14px;max-width:420px;margin-top:6px}
+.draft{font-size:16px;line-height:1.7;max-width:60ch;margin:14px 0 22px}.warn{color:#e0a43a;font-size:13px;margin-bottom:14px}
+.send{background:#6d6df0;color:#fff;border:0;border-radius:8px;padding:9px 16px;font:600 14px system-ui}.ghost{background:none;border:0;color:#c8c8d0;font:14px system-ui;padding:9px 12px}kbd{font:11px system-ui;background:#ffffff22;border-radius:4px;padding:1px 5px;margin-left:6px}
+dl{display:grid;grid-template-columns:90px 1fr;gap:12px 8px;margin:14px 0;font-size:13px}dt{color:#9a9aa4}dd{margin:0}.rail{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#9a9aa4;padding:0!important}.rail span{writing-mode:vertical-rl;font-size:12px}
+</style>
+<div class="head"><b>Refunds</b><span class="q" style="font-size:13px">4 of 31 · 12 drafts ready<div class="prog"><i></i></div></span><span class="seg"><b class="on">By topic</b><b>By confidence</b></span><span class="q">Mine</span><span style="margin-left:auto" class="q">All requests <kbd>G</kbd></span></div>
+<div class="bar">Previous · Wrong size sent, exchange requested</div>
+<div class="work"><section><h1>Refund not received after return was delivered</h1><div class="meta"><span>#48213</span><span>Maple &amp; Co</span><span>Email</span><span class="wait">waiting 3h</span><span>Unassigned</span></div><b>Priya N.</b> <span class="q" style="font-size:12px">3 hours ago</span><div class="msg">Hi, the tracking page says my return was delivered to your warehouse nine days ago but I still have not been refunded. Order 48213. Can you tell me what is going on?</div></section>
+<section><b>Drafted reply</b><div class="draft">Hi Priya, thanks for your patience. Your parcel was scanned in at the warehouse on the 3rd, and the refund of $64.00 was issued this morning. It should reach your card within three working days.</div><div class="warn">▲ Before you send: the refund shows as issued but not yet settled.</div><button class="send">Send to Priya <kbd>⌘↵</kbd></button><button class="ghost">Edit <kbd>E</kbd></button><button class="ghost">Skip <kbd>↓</kbd></button></section>
+<section><b>Details</b><dl><dt>Customer</dt><dd>Priya N.</dd><dt>Order</dt><dd>48213 · $64.00</dd><dt>Returned</dt><dd>Delivered 3 May</dd><dt>Status</dt><dd>Needs first reply</dd><dt>Tags</dt><dd>refund · carrier</dd></dl></section>
+<div class="rail">↑<span>4 of 31</span>↓</div></div>
+<div class="bar">Next · Return label will not download ↓</div>
