@@ -108,6 +108,25 @@ makes people relearn a screen they already knew.
   Act on what blocks understanding or the main action; note the rest and move
   on.
 
+This is not permission to go easy. The bar stays where the rest of this file
+puts it:
+
+- **Intent is not an excuse.** A deliberate choice that still makes the screen
+  hard to use is still a problem. Report it plainly, with what it costs the
+  person, and propose the fix; the difference is only that you raise it rather
+  than quietly overwrite it.
+- **"Probably intentional" needs evidence.** If you can't point to the reason
+  (a doc, a comment, a consistent pattern, the author saying so), it isn't
+  intentional, it's unexamined. Don't use the phrase to skip work.
+- **Consistent and wrong is still wrong.** A fault repeated on every page is a
+  bigger finding, not a smaller one. Fix it at its source.
+- **Every real problem gets named.** Keeping a change small never means
+  leaving a finding out of the review. If you decide not to fix something,
+  say so and say why.
+- **Don't stop at "fine".** A screen with nothing broken can still be flat,
+  generic or tiring. Passing the checks is the floor; the reference screens
+  are the standard.
+
 ### Fresh eyes
 
 Spawn two or three subagents, in parallel, each with one screenshot and almost
@@ -175,7 +194,7 @@ before editing:
 ```
 What this screen is for: <one sentence>
 What's working and stays as it is: <list>
-Looks unusual but seems deliberate: <what, and why you think so; ask if unsure>
+Looks unusual but seems deliberate: <what, the evidence it is deliberate, and whether it still costs the person anything>
 Problems:
 1. <what a person experiences> — <cause> — <fix> (file:line)
 ```
