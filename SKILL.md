@@ -78,6 +78,36 @@ look at or touch, with quiet around it.
    sizes. Screenshot it again and send it to new critics, not the ones who saw
    the old version. Show the before and after side by side.
 
+### Leave what works alone
+
+Most of a screen is usually fine, and some of what looks odd is deliberate.
+This skill is a way of finding what hurts, not a template every screen has to
+be rebuilt into. A review that changes everything is as unhelpful as one that
+changes nothing: it throws away decisions that were made on purpose, and it
+makes people relearn a screen they already knew.
+
+- **Start by listing what to keep.** What already works, what is distinctive,
+  what people are used to. Write it down before the problems, and protect it
+  while fixing them.
+- **Assume intent until shown otherwise.** If something breaks a rule here,
+  look for the reason first: a comment, a design doc, a commit message, the
+  same choice made consistently elsewhere. A dense table in a tool people use
+  all day, a page that scrolls, a second accent colour, an unusual control can
+  each be exactly right. A choice made the same way in many places is a
+  decision; a one-off is more likely an accident.
+- **Ask when it is unclear** whether something is deliberate, and say what you
+  would change and why, rather than changing it and explaining afterwards.
+- **Fix the thing that hurts, and stop.** Prefer the smallest change that
+  removes the problem: quieten before removing, move before redesigning,
+  redesign only when the shape itself is wrong. Don't restyle neighbours that
+  were not part of the problem.
+- **The rules are defaults, not laws.** Each has a reason given beside it.
+  Where the reason doesn't apply, neither does the rule, and the project's own
+  decisions outrank this file.
+- **Not every critic remark is a task.** Critics will always find something.
+  Act on what blocks understanding or the main action; note the rest and move
+  on.
+
 ### Fresh eyes
 
 Spawn two or three subagents, in parallel, each with one screenshot and almost
@@ -144,7 +174,8 @@ before editing:
 
 ```
 What this screen is for: <one sentence>
-What's working: <keep these>
+What's working and stays as it is: <list>
+Looks unusual but seems deliberate: <what, and why you think so; ask if unsure>
 Problems:
 1. <what a person experiences> — <cause> — <fix> (file:line)
 ```
@@ -638,6 +669,8 @@ Everything above applies harder, because there is less room and one thumb.
 Run these on the rendered screen, at a laptop size (about 1280×720) and a
 phone size (about 390×844). `scripts/audit.js` answers the countable ones.
 
+- What already worked is still there, and nothing was changed that wasn't
+  part of a problem. Anything that looked deliberate was kept or asked about.
 - Whether the page scrolls was decided on purpose. On a working screen,
   nothing needed for the decision can scroll out of reach at either size; on a
   reading or browsing screen there is one scrollbar. No sideways scroll. No
